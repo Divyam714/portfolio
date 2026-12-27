@@ -1,80 +1,152 @@
 import type { Route } from "./+types/home";
+import { Award, Code2, Megaphone, Sparkles } from "lucide-react";
 import { BentoCard } from "../components/BentoCard";
 import { ThemeToggle } from "../components/ThemeToggle";
+import { ProjectsSection } from "../components/ProjectsSection";
+import { ContactSection } from "../components/ContactSection";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Divyam | Frontend Developer" },
+    { title: "Divyam | Frontend Developer & ML Enthusiast" },
     {
       name: "description",
-      content: "Frontend developer portfolio — React, TypeScript, and fast web experiences.",
+      content:
+        "IIIT undergrad building fast React/TypeScript web apps, Python ML models, and leading GDG community initiatives.",
     },
   ];
 }
+
+const SKILLS = [
+  "React",
+  "TypeScript",
+  "JavaScript",
+  "Tailwind CSS",
+  "Python",
+  "NumPy",
+  "Pandas",
+  "Matplotlib",
+  "Scikit-learn",
+  "C / C++",
+  "Java",
+];
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-zinc-50 px-4 py-10 text-zinc-900 transition-colors duration-200 dark:bg-zinc-950 dark:text-zinc-100 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-5xl">
-        {/* Top bar */}
         <header className="mb-6 flex items-center justify-between">
           <span className="font-mono text-sm font-semibold tracking-tight text-zinc-600 dark:text-zinc-400">
-            ~/portfolio
+            ~/divyam
           </span>
           <ThemeToggle />
         </header>
 
-        {/* Responsive Bento Grid: 1 col on mobile, 4 cols on desktop */}
         <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
-          {/* Hero / Bio Tile (Spans 3 columns on desktop) */}
+          {/* Hero Tile */}
           <BentoCard className="md:col-span-3">
             <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              Open to Data Analytics/ Data Science/ ML/ FrontEnd / SWE Roles
+              IIIT Undergrad · GDG Core Member
             </div>
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
               Hey, I&apos;m Divyam.
             </h1>
             <p className="mt-3 max-w-2xl text-zinc-600 dark:text-zinc-400">
-              IIIT Guwahati undergrad obsessed with crafting fast, accessible, and clean
-              frontend interfaces with React Javascript and TypeScript.
+              Frontend developer, Python ML explorer, and public speaker. I build
+              fast web experiences for college fests, model real-world datasets,
+              and turn ideas into high-reach digital communities.
             </p>
           </BentoCard>
 
-          {/* Quick Stats / Location Tile */}
-          <BentoCard title="Snapshot" className="flex flex-col justify-between">
+          {/* DSA & Code Stats Tile */}
+          <BentoCard title="Problem Solving" className="flex flex-col justify-between">
             <div>
-              <p className="text-2xl font-bold">IIIT</p>
+              <div className="flex items-center gap-2 text-emerald-500">
+                <Code2 className="h-5 w-5" />
+                <span className="font-mono text-xs">C++ / DSA</span>
+              </div>
+              <p className="mt-3 text-3xl font-bold">50+</p>
               <p className="text-sm text-zinc-600 dark:text-zinc-400">
-                B.Tech Student
+                LeetCode problems solved in C++
               </p>
             </div>
-            <p className="mt-4 font-mono text-xs text-zinc-500">India · IST</p>
+            <p className="mt-4 font-mono text-xs text-zinc-500">Bihar · India</p>
+          </BentoCard>
+
+          {/* Leadership & Public Speaking Tile */}
+          <BentoCard title="Leadership & Speaking" className="md:col-span-2">
+            <ul className="space-y-3 text-sm">
+              <li className="flex items-start gap-3">
+                <Award className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" />
+                <div>
+                  <p className="font-medium">
+                    Viksit Bharat Young Leaders Dialogue 2026
+                  </p>
+                  <p className="text-zinc-600 dark:text-zinc-400">
+                    Represented Bihar at Bharat Mandapam, New Delhi — presented
+                    women-led development ideas to PM Shri Narendra Modi.
+                  </p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-indigo-400" />
+                <div>
+                  <p className="font-medium">
+                    1st Runner-Up — Arena of Arguments 2026
+                  </p>
+                  <p className="text-zinc-600 dark:text-zinc-400">
+                    College-wide debate championship.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </BentoCard>
+
+          {/* Community & Growth Tile */}
+          <BentoCard title="Community & Growth" className="md:col-span-2">
+            <ul className="space-y-3 text-sm">
+              <li className="flex items-start gap-3">
+                <Megaphone className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+                <div>
+                  <p className="font-medium">GDG Core Member (First-Year Select)</p>
+                  <p className="text-zinc-600 dark:text-zinc-400">
+                    One of the only first-years selected to the Google Developer
+                    Group core team; leading the official Instagram presence.
+                  </p>
+                </div>
+              </li>
+              <li className="flex items-start gap-3">
+                <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-pink-500" />
+                <div>
+                  <p className="font-medium">code_masala · 25K+ Followers</p>
+                  <p className="text-zinc-600 dark:text-zinc-400">
+                    Scaled an Instagram tech/content channel to millions in
+                    engagement, with a top reel crossing 4.5M+ views.
+                  </p>
+                </div>
+              </li>
+            </ul>
           </BentoCard>
 
           {/* Tech Stack Tile */}
-          <BentoCard title="Core Stack" className="md:col-span-2">
+          <BentoCard title="Tech Stack" className="md:col-span-4">
             <div className="flex flex-wrap gap-2">
-              {["React", "Machine Larning", "Tailwind CSS", "JavaScript", "Git", "Python", "C++", "DSA", "Data Analytics", "Mathematical Modelling", "Neon-Tech", "PostreSQL"].map(
-                (skill) => (
-                  <span
-                    key={skill}
-                    className="rounded-lg bg-zinc-100 px-3 py-1.5 text-sm font-medium text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200"
-                  >
-                    {skill}
-                  </span>
-                )
-              )}
+              {SKILLS.map((skill) => (
+                <span
+                  key={skill}
+                  className="rounded-lg bg-zinc-100 px-3 py-1.5 font-mono text-xs font-medium text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200"
+                >
+                  {skill}
+                </span>
+              ))}
             </div>
           </BentoCard>
 
-          {/* Featured Projects Placeholder */}
-          <BentoCard title="Featured Work" className="md:col-span-2">
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
-              Next up: we&apos;ll create a typed projects data file, filterable
-              cards, and dynamic project detail routes.
-            </p>
-          </BentoCard>
+          {/* Filterable Projects Tile */}
+          <ProjectsSection />
+
+          {/* Interactive Contact Tile */}
+          <ContactSection />
         </div>
       </div>
     </main>

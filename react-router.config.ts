@@ -1,7 +1,9 @@
 import type { Config } from "@react-router/dev/config";
+import { PROJECTS } from "./app/data/projects";
 
 export default {
   ssr: false,
-  prerender: true,
+  prerender() {
+    return ["/", ...PROJECTS.map((p) => `/projects/${p.slug}`)];
+  },
 } satisfies Config;
-//as we need a zero backend site we dont need ssr to be true
