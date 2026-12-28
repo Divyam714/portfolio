@@ -40,7 +40,7 @@ const INTENT_META: Record<
   },
 };
 
-const EMAIL = "your.email@example.com"; // <-- Replace with your email
+const EMAIL = "divyamraj221@gmail.com";
 
 const SOCIALS = [
   { label: "GitHub", href: "https://github.com/your-username" },

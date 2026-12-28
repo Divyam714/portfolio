@@ -1,87 +1,81 @@
-# Welcome to React Router!
+# ~/divyam — Developer Portfolio
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A fast, zero-lag, mobile-first personal portfolio built with **React**, **TypeScript**, **React Router v7**, and **Tailwind CSS v4** using a modular **Bento Grid** layout.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+Designed to run smoothly at 60fps on any device (no heavy 3D/WebGL bloat) and statically pre-rendered for instant loads and clean **Google Search Console** indexing.
 
-## Features
+## ✨ Highlights
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- **Modular Bento Grid** — Responsive CSS Grid that adapts cleanly from a 4-column desktop layout to a single-column mobile stack.
+- **Dark Mode First** — Defaults to dark mode with a zero-flash class-based Light/Dark toggle persisted in `localStorage`.
+- **Interactive Project Showcase** — Filterable Web Dev & ML/Data cards with dynamic, statically pre-rendered case study routes (`/projects/:slug`).
+- **Swipeable Moments Gallery** — Pure CSS GPU-accelerated photo slider supporting touch gestures, keyboard navigation, and thumbnail previews.
+- **Quick-Ping Contact Tile** — Live IST clock, one-click copy email, intent-based dynamic prompts, and a zero-backend form powered by Web3Forms.
+- **SEO Ready** — Static HTML pre-rendering (`ssr: false`, `prerender: true`) for both the landing page and every project detail route.
 
-## Getting Started
+## 🛠️ Tech Stack
 
-### Installation
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | React 19 + React Router v7 |
+| **Language** | TypeScript |
+| **Build Tool** | Vite |
+| **Styling** | Tailwind CSS v4 |
+| **Icons** | Lucide React |
+| **Contact Form** | Web3Forms (Zero-Backend) |
 
-Install the dependencies:
+## 📁 Project Structure
 
-```bash
-npm install
+```text
+├── app/
+│   ├── components/
+│   │   ├── BentoCard.tsx        # Reusable typed Bento container
+│   │   ├── ContactSection.tsx   # Interactive Quick-Ping form + live IST clock
+│   │   ├── MomentsSlider.tsx    # Touch & keyboard-friendly photo slider
+│   │   ├── ProjectsSection.tsx  # Filterable visual project cards
+│   │   └── ThemeToggle.tsx      # Dark/Light mode switcher
+│   ├── data/
+│   │   └── projects.ts          # Strictly typed project catalog
+│   ├── routes/
+│   │   ├── home.tsx             # Main Bento Grid landing page
+│   │   └── project-detail.tsx   # Dynamic /projects/:slug case study page
+│   ├── app.css                  # Tailwind v4 entry & dark variant config
+│   ├── root.tsx                 # Outer HTML shell & global layout
+│   └── routes.ts                # Route definitions
+├── public/
+│   └── images/                  # Optimized .webp assets (avatar, projects, moments)
+└── react-router.config.ts       # Static pre-rendering configuration
 ```
 
-### Development
+## 🚀 Local Setup
 
-Start the development server with HMR:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/<your-username>/portfolio.git
+   cd portfolio
+   ```
 
-```bash
-npm run dev
-```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Your application will be available at `http://localhost:5173`.
+3. **Configure environment variables**
+   Create a `.env` file in the project root and add your [Web3Forms](https://web3forms.com/) access key:
+   ```env
+   VITE_WEB3FORMS_KEY=your_web3forms_access_key
+   ```
 
-## Building for Production
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
 
-Create a production build:
+5. **Build for production (static pre-render)**
+   ```bash
+   npm run build
+   ```
 
-```bash
-npm run build
-```
+## 📄 License
 
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+MIT — feel free to take inspiration, just swap in your own content and photos.

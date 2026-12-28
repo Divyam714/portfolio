@@ -43,6 +43,7 @@ export default function ProjectDetail({ params }: Route.ComponentProps) {
           <p className="font-mono text-xs uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
             {project.role}
           </p>
+          <img src={project.image} alt={project.title} className="mb-6 aspect-[16/9] w-full rounded-xl border border-zinc-200 object-cover dark:border-zinc-800" />
           <h1 className="mt-2 text-3xl font-bold tracking-tight">{project.title}</h1>
           <p className="mt-4 text-zinc-600 dark:text-zinc-400">{project.summary}</p>
 

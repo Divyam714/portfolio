@@ -4,6 +4,7 @@ import { BentoCard } from "../components/BentoCard";
 import { ThemeToggle } from "../components/ThemeToggle";
 import { ProjectsSection } from "../components/ProjectsSection";
 import { ContactSection } from "../components/ContactSection";
+import { MomentsSlider } from "../components/MomentsSlider";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -44,6 +45,11 @@ export default function Home() {
         <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
           {/* Hero Tile */}
           <BentoCard className="md:col-span-3">
+            <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+            <img
+              src="/images/me.webp" alt="Divyam" className="h-20 w-20 shrink-0 rounded-2xl border border-zinc-200 object-cover dark:border-zinc-700 sm:h-24 sm:w-24"/>
+              <div>
+                {/* keep your existing status badge, h1, and short intro here */}
             <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
               IIIT Undergrad · GDG Core Member
@@ -56,6 +62,8 @@ export default function Home() {
               fast web experiences for college fests, model real-world datasets,
               and turn ideas into high-reach digital communities.
             </p>
+            </div>
+          </div>
           </BentoCard>
 
           {/* DSA & Code Stats Tile */}
@@ -142,10 +150,8 @@ export default function Home() {
             </div>
           </BentoCard>
 
-          {/* Filterable Projects Tile */}
           <ProjectsSection />
-
-          {/* Interactive Contact Tile */}
+          <MomentsSlider/>
           <ContactSection />
         </div>
       </div>

@@ -3,21 +3,27 @@ export type ProjectCategory = "web" | "ml";
 export interface Project {
   slug: string;
   title: string;
+  tagline: string;
   category: ProjectCategory;
   role: string;
+  image: string;
+  gradient: string;
   summary: string;
   highlights: string[];
   tech: string[];
-  githubUrl?: string; // ? matlab optional hai, jab time milega to i'll update it sabme ek githubUrl: daal ke url daal dena
+  githubUrl?: string;
   liveUrl?: string;
 }
 
 export const PROJECTS: Project[] = [
   {
     slug: "yuvaan-fest-website",
-    title: "Yuvaan — College Fest Website",
+    title: "Yuvaan Fest Platform",
+    tagline: "High-traffic flagship fest site built for smooth mobile browsing.",
     category: "web",
-    role: "Core Tech Team Member",
+    role: "Core Tech Team",
+    image: "/images/projects/yuvaan.webp",
+    gradient: "from-emerald-500/25 via-teal-500/10 to-zinc-900",
     summary:
       "Built the official high-traffic web platform for Yuvaan as part of the core tech team, focusing on responsive UI and smooth cross-device performance.",
     highlights: [
@@ -28,9 +34,12 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "inizio-ie-cell",
-    title: "INIZIO — I&E Cell Flagship Fest",
+    title: "INIZIO — I&E Cell Fest",
+    tagline: "Official web experience for the college entrepreneurship fest.",
     category: "web",
-    role: "Frontend Developer",
+    role: "Frontend Dev",
+    image: "/images/projects/inizio.webp",
+    gradient: "from-indigo-500/25 via-violet-500/10 to-zinc-900",
     summary:
       "Developed the web experience for INIZIO, the college Innovation & Entrepreneurship Cell's flagship fest.",
     highlights: [
@@ -41,9 +50,12 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "airport-passenger-ml",
-    title: "25K Airport Passenger Analysis & Linear Regression",
+    title: "25K Airport Passenger ML",
+    tagline: "Linear Regression predictions & statistical plots on 25,000 records.",
     category: "ml",
-    role: "ML & Data Analysis",
+    role: "ML & Data",
+    image: "/images/projects/airport-ml.webp",
+    gradient: "from-amber-500/25 via-orange-500/10 to-zinc-900",
     summary:
       "Analyzed and modeled a 25,000-row airport passenger dataset using Linear Regression and custom statistical visualizations.",
     highlights: [
@@ -54,9 +66,12 @@ export const PROJECTS: Project[] = [
   },
   {
     slug: "js-web-photo-editor",
-    title: "Browser-Based JS Photo Editor",
+    title: "Browser JS Photo Editor",
+    tagline: "Zero-backend canvas photo editor running natively in the browser.",
     category: "web",
     role: "Creator",
+    image: "/images/projects/photo-editor.webp",
+    gradient: "from-pink-500/25 via-rose-500/10 to-zinc-900",
     summary:
       "Lightweight client-side photo editor built with vanilla JavaScript for instant image adjustments directly in the browser.",
     highlights: [
