@@ -43,10 +43,10 @@ const INTENT_META: Record<
 const EMAIL = "divyamraj221@gmail.com";
 
 const SOCIALS = [
-  { label: "GitHub", href: "https://github.com/your-username" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/your-username" },
-  { label: "LeetCode", href: "https://leetcode.com/u/your-username" },
-  { label: "Instagram", href: "https://instagram.com/code_masala" },
+  { label: "GitHub", href: "https://github.com/Divyam714" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/divyam-raj-6554b9431" },
+  { label: "LeetCode", href: "https://leetcode.com/u/divyamraj_07/" },
+  { label: "Instagram", href: "https://instagram.com/divyam.714" },
 ];
 
 export function ContactSection() {
