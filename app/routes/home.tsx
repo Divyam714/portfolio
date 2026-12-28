@@ -7,13 +7,24 @@ import { ContactSection } from "../components/ContactSection";
 import { MomentsSlider } from "../components/MomentsSlider";
 
 export function meta({}: Route.MetaArgs) {
+  const url = "https://divyamdev.vercel.app";
+  const title = "Divyam | Frontend Developer & ML Enthusiast";
+  const description =
+    "IIIT undergrad building fast React/TypeScript web apps, Python ML models, and leading GDG community initiatives.";
+  const image = `${url}/images/me.webp`;
+
   return [
-    { title: "Divyam | Frontend Developer & ML Enthusiast" },
-    {
-      name: "description",
-      content:
-        "IIIT undergrad building fast React/TypeScript web apps, Python ML models, and leading GDG community initiatives.",
-    },
+    { title },
+    { name: "description", content: description },
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: url },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:image", content: image },
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: title },
+    { name: "twitter:description", content: description },
+    { name: "twitter:image", content: image },
   ];
 }
 
