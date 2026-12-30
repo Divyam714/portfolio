@@ -14,7 +14,13 @@ export interface Project {
   githubUrl?: string;
   liveUrl?: string;
 }
-
+// {
+//     slug: "yuvaan-fest-website",
+//     title: "Yuvaan Fest Platform",
+//     // ...keep your existing fields
+//     githubUrl: "https://github.com/divyam714/yuvaan-repo",
+//     liveUrl: "https://yuvaan-site-link.com", // optional
+//   },
 export const PROJECTS: Project[] = [
   {
     slug: "yuvaan-fest-website",
@@ -31,6 +37,8 @@ export const PROJECTS: Project[] = [
       "Optimized layouts and assets for fast mobile load times during peak fest traffic.",
     ],
     tech: ["React", "JavaScript", "Tailwind CSS", "Git"],
+    githubUrl: "https://github.com/TechnicalBoard-IIITG/yuvaan_2k27",
+    liveUrl: "https://www.yuvaan.org.in", // optional
   },
   {
     slug: "inizio-ie-cell",
@@ -63,6 +71,7 @@ export const PROJECTS: Project[] = [
       "Built custom plotting scripts for PDFs, log10 transforms, noise functions, and rolling averages.",
     ],
     tech: ["Python", "NumPy", "Pandas", "Matplotlib", "Scikit-learn"],
+    githubUrl: "https://github.com/Divyam714/airport-passenger-eda",
   },
   {
     slug: "js-web-photo-editor",
@@ -79,5 +88,6 @@ export const PROJECTS: Project[] = [
       "Real-time filter controls and instant export workflow.",
     ],
     tech: ["JavaScript", "HTML5 Canvas", "CSS"],
+    githubUrl: "https://github.com/CodeMasala5k/PhotoEditor",
   },
 ];

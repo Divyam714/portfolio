@@ -3,6 +3,7 @@ import { ArrowLeft, ExternalLink, Code2 } from "lucide-react";
 import type { Route } from "./+types/project-detail";
 import { PROJECTS } from "../data/projects";
 import { BentoCard } from "../components/BentoCard";
+import { GithubButton } from "../components/GithubButton";
 
 
 export function meta({ params }: Route.MetaArgs) {
@@ -69,30 +70,23 @@ export default function ProjectDetail({ params }: Route.ComponentProps) {
             ))}
           </div>
 
-          {(project.liveUrl || project.githubUrl) && (
-            <div className="mt-6 flex flex-wrap gap-3 border-t border-zinc-200 pt-5 dark:border-zinc-800">
-              {project.liveUrl && (
-                <a
-                  href={project.liveUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg bg-zinc-900 px-4 py-2 text-sm font-medium text-white dark:bg-zinc-100 dark:text-zinc-900"
-                >
-                  Live Site <ExternalLink className="h-4 w-4" />
-                </a>
-              )}
-              {project.githubUrl && (
-                    <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-4 py-2 text-sm font-medium dark:border-zinc-700"
-                    >
-                Source Code <Code2 className="h-4 w-4"/>
-                </a>
+          {(project.githubUrl || project.liveUrl) && (
+  <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-zinc-200 pt-5 dark:border-zinc-800">
+    {project.githubUrl && <GithubButton href={project.githubUrl} />}
+
+    {project.liveUrl && (
+        <a
+        href={project.liveUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-2.5 text-sm font-medium text-emerald-700 transition-all duration-200 hover:-translate-y-0.5 hover:bg-emerald-500/20 active:scale-[0.98] dark:text-emerald-300"
+        >
+        <span>Live Demo</span>
+          <ExternalLink className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </a>
             )}
-            </div>
-          )}
+        </div>
+        )}
         </BentoCard>
       </div>
     </main>
