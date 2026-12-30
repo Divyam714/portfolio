@@ -9,7 +9,7 @@ import { MomentsSlider } from "../components/MomentsSlider";
 
 export function meta({}: Route.MetaArgs) {
   const url = "https://divyamdev.vercel.app";
-  const title = "Divyam | Frontend Developer & ML Enthusiast";
+  const title = "Divyam | Web Developer & ML Enthusiast";
   const description =
     "IIIT undergrad building fast React/TypeScript web apps, Python ML models, and leading GDG community initiatives.";
   const image = `${url}/images/me.webp`;
@@ -106,7 +106,7 @@ export default function Home() {
 
               <div className="flex-1">
                 <div className="mb-2.5 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-700 dark:text-emerald-300">
-                  IIIT Undergrad · GDG Core Member
+                  IIITG Undergrad · GDG Core Member
                 </div>
                 <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
                   Hey, I&apos;m{" "}
@@ -115,9 +115,9 @@ export default function Home() {
                   </span>
                 </h1>
                 <p className="mt-2.5 max-w-xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400 sm:text-base">
-                  Frontend engineer, Python ML explorer &amp; public speaker. I
-                  ship fast web experiences for college fests, model real-world
-                  datasets, and build high-reach tech communities.
+                  Website developer, Python ML explorer &amp; public speaker. I
+                  ship fast web experiences for myself and college fests, model real-world
+                  datasets using graph theory, and build high-reach tech communities.
                 </p>
 
                 {/* Primary Hero CTAs */}
