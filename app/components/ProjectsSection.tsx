@@ -30,7 +30,7 @@ export function ProjectsSection() {
       : PROJECTS.filter((project) => project.category === activeFilter);
 
   return (
-    <BentoCard title="Selected Work" className="md:col-span-4">
+    <BentoCard title="Selected Work" className="md:col-span-4" id="work">
       {/* Filter Pills */}
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap gap-2">

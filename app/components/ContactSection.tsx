@@ -125,7 +125,7 @@ export function ContactSection() {
   };
 
   return (
-    <BentoCard title="Ping Me" className="md:col-span-4">
+    <BentoCard title="Ping Me" className="md:col-span-4" id="contact">
       <div className="grid grid-cols-1 gap-8 md:grid-cols-5">
         {/* Left Column: Minimal Vibe, Live Clock, Copy Email & Social Pills */}
         <div className="flex flex-col justify-between gap-6 md:col-span-2">
@@ -163,7 +163,7 @@ export function ContactSection() {
           </div>
 
           {/* Compact Social Dock */}
-          <div className="flex flex-wrap gap-2">
+          <div className="grid grid-cols-2 gap-2">
             {SOCIALS.map((social) => (
               <a
                 key={social.label}
